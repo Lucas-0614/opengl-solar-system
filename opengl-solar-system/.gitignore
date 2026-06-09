@@ -1,0 +1,14 @@
+# Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+*.user
+*.suo
+*.db
+*.ipch
+*.obj
+*.exe
+*.pdb
+# Bundled third-party libs (see README for setup)
+Libraries/

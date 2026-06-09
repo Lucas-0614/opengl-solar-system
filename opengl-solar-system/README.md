@@ -4,9 +4,6 @@ An interactive, real-time 3D solar system rendered from scratch in modern **C++ 
 Textured planets orbit a glowing sun under per-fragment Phong lighting, and the scene can be
 explored with three switchable camera modes.
 
-> 📸 **Screenshots:** add 2–3 captures of the running scene here (e.g. `docs/orbit.png`,
-> `docs/closeup.png`). A short screen-recording GIF of the orbiting planets makes a strong
-> first impression — replace this line with it.
 
 ## Features
 
